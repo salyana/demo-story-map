@@ -1,0 +1,187 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.325, 34.185] },
+      "properties": {
+        "locationName": "Warner Bros. Studio",
+        "movieTitle": "Casablanca",
+        "releaseYear": 1942,
+        "previewImageUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=250&fit=crop",
+        "description": "Classic studio lot where many iconic scenes were filmed. The backlot has stood in for countless locations around the world.",
+        "storyPageUrl": "https://example.com/stories/casablanca-warner-bros",
+        "movieTag": "Casablanca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.318, 34.192] },
+      "properties": {
+        "locationName": "Burbank Town Center",
+        "movieTitle": "Casablanca",
+        "releaseYear": 1942,
+        "previewImageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=400&h=250&fit=crop",
+        "description": "Downtown Burbank area that has doubled for European streets in numerous films from the Golden Age of Hollywood.",
+        "storyPageUrl": "https://example.com/stories/casablanca-town-center",
+        "movieTag": "Casablanca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.338, 34.178] },
+      "properties": {
+        "locationName": "Walt Disney Studios",
+        "movieTitle": "Mary Poppins",
+        "releaseYear": 1964,
+        "previewImageUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=400&h=250&fit=crop",
+        "description": "Where Disney's live-action classics were produced. The studio's soundstages hosted the magical nanny's London adventures.",
+        "storyPageUrl": "https://example.com/stories/mary-poppins-disney",
+        "movieTag": "Mary Poppins"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.308, 34.175] },
+      "properties": {
+        "locationName": "NBC Studios",
+        "movieTitle": "The Tonight Show",
+        "releaseYear": 1954,
+        "previewImageUrl": "https://images.unsplash.com/photo-1574267432644-f610f1a0c96b?w=400&h=250&fit=crop",
+        "description": "Historic home of late-night television. Countless film stars have passed through for promotional appearances.",
+        "storyPageUrl": "https://example.com/stories/tonight-show-nbc",
+        "movieTag": "The Tonight Show"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.332, 34.198] },
+      "properties": {
+        "locationName": "Golden Oak Ranch (Burbank vicinity)",
+        "movieTitle": "Mary Poppins",
+        "releaseYear": 1964,
+        "previewImageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=250&fit=crop",
+        "description": "Outdoor filming location used for countryside and period scenes. Featured in many Disney productions.",
+        "storyPageUrl": "https://example.com/stories/mary-poppins-ranch",
+        "movieTag": "Mary Poppins"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.345, 34.188] },
+      "properties": {
+        "locationName": "Burbank Airport (Bob Hope)",
+        "movieTitle": "The Tonight Show",
+        "releaseYear": 1954,
+        "previewImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=400&h=250&fit=crop",
+        "description": "Historic airport often featured in film and television. A gateway for stars arriving in the entertainment capital.",
+        "storyPageUrl": "https://example.com/stories/tonight-show-airport",
+        "movieTag": "The Tonight Show"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.312, 34.182] },
+      "properties": {
+        "locationName": "Warner Bros. Ranch",
+        "movieTitle": "Argo",
+        "releaseYear": 2012,
+        "previewImageUrl": "https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=400&h=250&fit=crop",
+        "description": "Backlot and ranch used for period and international settings. Featured in the Oscar-winning drama about the Iran hostage crisis.",
+        "storyPageUrl": "https://example.com/stories/argo-ranch",
+        "movieTag": "Argo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.322, 34.172] },
+      "properties": {
+        "locationName": "Columbia Ranch",
+        "movieTitle": "Casablanca",
+        "releaseYear": 1942,
+        "previewImageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=250&fit=crop",
+        "description": "Historic studio ranch that stood in for exotic locations. Part of the Golden Age studio system.",
+        "storyPageUrl": "https://example.com/stories/casablanca-columbia",
+        "movieTag": "Casablanca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.335, 34.165] },
+      "properties": {
+        "locationName": "Disney Animation Building",
+        "movieTitle": "Mary Poppins",
+        "releaseYear": 1964,
+        "previewImageUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=400&h=250&fit=crop",
+        "description": "Where classic Disney animation was created. The blend of live action and animation was pioneered here.",
+        "storyPageUrl": "https://example.com/stories/mary-poppins-animation",
+        "movieTag": "Mary Poppins"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.302, 34.188] },
+      "properties": {
+        "locationName": "Universal backlot (Burbank area)",
+        "movieTitle": "The Artist",
+        "releaseYear": 2011,
+        "previewImageUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=250&fit=crop",
+        "description": "Period streets and soundstages used for the silent-era Hollywood homage that won the Academy Award for Best Picture.",
+        "storyPageUrl": "https://example.com/stories/the-artist-backlot",
+        "movieTag": "The Artist"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.355, 34.178] },
+      "properties": {
+        "locationName": "Lockheed View District",
+        "movieTitle": "The Tonight Show",
+        "releaseYear": 1954,
+        "previewImageUrl": "https://images.unsplash.com/photo-1574267432644-f610f1a0c96b?w=400&h=250&fit=crop",
+        "description": "Burbank neighborhood often used for establishing shots and suburban scenes in television and film.",
+        "storyPageUrl": "https://example.com/stories/tonight-show-lockheed",
+        "movieTag": "The Tonight Show"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.328, 34.202] },
+      "properties": {
+        "locationName": "Olive Avenue Corridor",
+        "movieTitle": "Argo",
+        "releaseYear": 2012,
+        "previewImageUrl": "https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=400&h=250&fit=crop",
+        "description": "Historic corridor that has doubled for 1970s and 1980s American and Middle Eastern streets in period films.",
+        "storyPageUrl": "https://example.com/stories/argo-olive",
+        "movieTag": "Argo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.315, 34.198] },
+      "properties": {
+        "locationName": "Magnolia Park",
+        "movieTitle": "The Artist",
+        "releaseYear": 2011,
+        "previewImageUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=250&fit=crop",
+        "description": "Vintage commercial district that evokes early Hollywood. A favorite for period productions.",
+        "storyPageUrl": "https://example.com/stories/the-artist-magnolia",
+        "movieTag": "The Artist"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-118.342, 34.172] },
+      "properties": {
+        "locationName": "Buena Vista Street (Disney)",
+        "movieTitle": "Mary Poppins",
+        "releaseYear": 1964,
+        "previewImageUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=400&h=250&fit=crop",
+        "description": "Studio backlot street that recreated Edwardian London for the beloved musical.",
+        "storyPageUrl": "https://example.com/stories/mary-poppins-buena-vista",
+        "movieTag": "Mary Poppins"
+      }
+    }
+  ]
+}
